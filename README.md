@@ -2,6 +2,8 @@
 
 This project implements a RISC-V disassembler and emulator in C. It supports decoding machine instructions and executing them with optional tracing and register inspection. Tracing allows for an in-depth look into how each intruction affects registers.
 
+Tiny RISC-V Instruction Set Architecture can be found on <a href="https://www.csl.cornell.edu/courses/ece6745/handouts/ece6745-tinyrv-isa.txt">here</a>.
+
 ## Project Structure
 <img src="images/sc.png" width="500">
 <br>
