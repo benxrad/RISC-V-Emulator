@@ -4,6 +4,7 @@ This project implements a RISC-V disassembler and emulator in C. It supports dec
 
 Tiny RISC-V Instruction Set Architecture can be found on <a href="https://www.csl.cornell.edu/courses/ece6745/handouts/ece6745-tinyrv-isa.txt">here</a>.
 
+To see a representation of how things work check <a href="https://github.com/benxrad/RISC-V-Emulator/blob/main/DisassembleFlowchart.pdf">this flowchart</a>.
 ## Project Structure
 <img src="images/sc.png" width="500">
 <br>
